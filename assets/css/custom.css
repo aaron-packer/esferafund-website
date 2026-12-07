@@ -1,0 +1,34 @@
+/* ==========================================================================
+   custom.css: put any NEW styles here.
+
+   tailwind.css is the original compiled stylesheet. It only contains the
+   Tailwind classes the site already uses, so a brand-new Tailwind class
+   (one not already somewhere in the HTML) will do nothing. For new styling,
+   write plain CSS in this file instead.
+
+   Brand colours: navy #1B4F72 · deep navy #0D2E45 · copper #C9884C
+                  sand #F5EFE6 · off-white #FAFAF8 · border #E8E0D5
+   Fonts:         "Playfair Display" (headings, .font-display)
+                  "DM Sans" (body, .font-body)
+   ========================================================================== */
+
+[hidden] { display: none !important; }
+
+/* Performance charts: mobile layout (generated) */
+@media (max-width: 639px) {
+  .m-1 { padding: 48px 20px 56px !important; }
+  .m-2 { max-width: 100% !important; }
+  .m-3 { margin-bottom: 32px !important; }
+  .m-4 { font-size: 10px !important; line-height: 14px !important; letter-spacing: 0.28em !important; }
+  .m-5 { font-size: 28px !important; line-height: 34px !important; }
+  .m-6 { display: none !important; }
+  .m-7 { display: flex !important; }
+  .m-8 { display: none !important; }
+  .m-9 { display: block !important; }
+  .m-10 { margin: 24px 0px 0px !important; }
+  .m-11 { padding: 64px 24px !important; }
+  .m-12 { display: none !important; }
+  .m-13 { display: flex !important; }
+  .m-14 { display: none !important; }
+  .m-15 { display: block !important; }
+}
