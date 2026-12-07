@@ -27,4 +27,8 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## Deploy
-Pushing to the `main` branch on GitHub deploys automatically (Netlify watches the repo). No build command. Publish directory: the repo root.
+Hosted on **GitHub Pages** from the `main` branch, repo root (repo: aaron-packer/esferafund-website).
+Pushing to `main` publishes automatically, usually within a minute or two. No build command.
+- `CNAME` holds the custom domain (esferafund.com). Don't delete or rename it.
+- `.nojekyll` tells GitHub to serve files as-is. Keep it.
+- DNS lives at Hostinger: apex A records -> GitHub Pages IPs, `www` CNAME -> aaron-packer.github.io. Leave MX/TXT (Google Workspace email, SPF) alone.
