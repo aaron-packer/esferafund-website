@@ -427,7 +427,7 @@ main { display: block; }
   .facts div { grid-template-columns: 96px 1fr; }
 }
 
-/* Pass 3 additions */
+/* Additions */
 mark.tbc { background: #FFE58A; color: #3a2a00; padding: 0 4px; border-radius: 2px; font-style: normal; }
 .hero-note { margin-top: 28px; font-size: 14px; color: rgba(255, 255, 255, 0.7); display: flex; align-items: center; gap: 12px; }
 .hero-note::before { content: ""; width: 24px; height: 1px; background: var(--copper); flex-shrink: 0; }
@@ -457,7 +457,7 @@ mark.tbc { background: #FFE58A; color: #3a2a00; padding: 0 4px; border-radius: 2
   .section-head--split { align-items: start; }
   .section-head--split .split-body { padding-top: 46px; }
 }
-/* Polish pass, Dec 2026 */
+/* Layout refinements */
 @media (min-width: 960px) { .page-hero-grid { align-items: start; } .page-hero-grid .lead:first-child { padding-top: 10px; } }
 .person { display: flex; flex-direction: column; }
 .person .person-facts { margin-top: auto; padding-top: 0; }
