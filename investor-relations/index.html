@@ -78,7 +78,7 @@
           </div>
           <div class="form-row form-row--2">
             <div class="field"><label for="ir-email">Email Address</label><input class="input" id="ir-email" name="email" type="email" autocomplete="email" required></div>
-            <div class="field"><label for="ir-phone">Phone <span class="opt">(optional)</span></label><input class="input" id="ir-phone" name="phone" type="tel" autocomplete="tel"></div>
+            <div class="field"><label for="ir-phone">Phone</label><input class="input" id="ir-phone" name="phone" type="tel" autocomplete="tel" pattern="[^0-9]*([0-9][^0-9]*){7,}" title="Enter a valid phone number, including area code." required></div>
           </div>
           <div class="form-row form-row--2">
             <div class="field">
